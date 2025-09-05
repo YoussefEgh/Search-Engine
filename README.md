@@ -1,1 +1,1 @@
-# Query-Match-Engine
+This project implements a simple search engine in C++ that indexes documents and allows keyword queries with support for + (must include) and - (exclude) operators. It uses tokenization, text normalization, and set operations to match queries against indexed URLs.
